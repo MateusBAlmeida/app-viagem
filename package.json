@@ -8,10 +8,12 @@
     "serve": "vite preview"
   },
   "devDependencies": {
+    "@types/node": "^26.6.12",
     "@types/ol": "^6.5.3",
     "vite": "^8.4.1"
   },
   "dependencies": {
-    "ol": "latest"
+    "ol": "latest",
+    "ol-geocoder": "^4.3.3"
   }
 }

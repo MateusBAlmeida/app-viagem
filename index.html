@@ -1,13 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/x-icon" href="https://openlayers.org/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Using OpenLayers with Vite</title>
-  </head>
-  <body>
-    <div id="map"></div>
-    <script type="module" src="./main.tsx"></script>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/x-icon" href="https://openlayers.org/favicon.ico" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Using OpenLayers with Vite</title>
+</head>
+
+<body>
+  <div id="map"></div>
+  <script type="module" src="./main.tsx"></script>
+  <div id="route-inputs">
+    <input type="text" id="partida" placeholder="Endereço de partida" />
+    <div id="paradas-container"></div>
+    <!-- <button type="button" id="add-parada">+ Adicionar parada</button> -->
+    <input type="text" id="chegada" placeholder="Endereço de chegada" />
+    <button type="button" id="calcular">Calcular rota</button>
+  </div>
+</body>
+
 </html>
