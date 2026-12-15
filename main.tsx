@@ -76,7 +76,8 @@ const map = new Map({
   target: 'map',
   layers: [
     new TileLayer({
-      source: new OSM()
+      source: new OSM(),
+      //className: 'dark-osm-base', // Adiciona a classe para o tema escuro
     })
   ],
   view: new View({

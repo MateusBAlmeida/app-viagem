@@ -14,7 +14,7 @@ html, body {
   position: absolute;
   top: 10px;
   right: 10px;
-  background: white;
+  background: rgba(255, 255, 255, 0.651);
   padding: 10px;
   border-radius: 5px;
   box-shadow: 0 2px 4px rgba(0,0,0,0.3);
@@ -22,6 +22,24 @@ html, body {
 input[type="text"] {
   width: 200px;
   margin-bottom: 5px;
+  font-size: 16px;
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  font-size: 16px;
+  color: white;
+  background-color: green;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: green 1px solid;
+}
+
+.dark-osm-base {
+  filter: invert(0.9) hue-rotate(180deg) saturate(0.8) brightness(0.7);
 }
 
 
