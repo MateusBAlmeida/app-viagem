@@ -4,7 +4,7 @@ const API_BASE = 'https://api.spotify.com/v1';
 
 // Wrapper para chamadas autenticadas
 async function spotifyFetch(endpoint: string, options: RequestInit = {}) {
-  const token = getSpotifyToken();
+  let token = getSpotifyToken();
   if (!token) {
     token = await refreshSpotifyToken();
     if (!token) throw new Error('Não autenticado no Spotify');
