@@ -13,7 +13,13 @@
     "vite": "^8.4.1"
   },
   "dependencies": {
+    "dotenv": "^18.0.10",
     "ol": "latest",
     "ol-geocoder": "^4.3.3"
+  },
+  "compilerOptions": {
+    "types": [
+      "node"
+    ]
   }
 }
